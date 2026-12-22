@@ -1,12 +1,12 @@
 {
- "version": "1.5.0",
- "code": 2013,
+ "version": "1.6.0",
+ "code": 2014,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.5.0.apk",
- "sha256": "28181b41a1a7afc0c4cb6b912a1f8d5bbcab7382de43d97c4e13654957e6b9e7",
- "size": 20803959,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.6.0.apk",
+ "sha256": "5b5a26c7910ff7ed6f44b8f9cbf4a78d365046ecd2f1ebcae4a4e1a3db02a04f",
+ "size": 20804103,
  "notes": {
-  "en": "Talk to Nimbuu: tap the microphone and say rainbow, make it rain, louder or good night. Danish and English.",
-  "da": "Tal til Nimbuu: tryk på mikrofonen, og sig regnbue, lad det regne, højere eller godnat. Dansk og engelsk."
+  "en": "Mix colours: say pink and yellow, red and white stripes, unicorn or volcano, or pick them yourself under Colour mix.",
+  "da": "Bland farver: sig lyserød og gul, røde og hvide striber, enhjørning eller vulkan, eller vælg dem selv under Farvemix."
  }
 }
