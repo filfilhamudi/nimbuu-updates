@@ -1,12 +1,12 @@
 {
- "version": "1.6.1",
- "code": 2015,
+ "version": "1.7.0",
+ "code": 2016,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.6.1.apk",
- "sha256": "e64664853429af4fc59791935d2d72f9124a257bad2b5847f3ba8939e6924d40",
- "size": 20804103,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.7.0.apk",
+ "sha256": "60e7fcafa21fe0eac91937b96dead3d818e1b2981a8613e744a7c24550bbf0be",
+ "size": 20804235,
  "notes": {
-  "en": "Talk to Nimbuu now acts on what it hears. Before, some phones heard you but nothing happened.",
-  "da": "Tal til Nimbuu gør nu det, den hører. Før kunne telefonen høre dig, uden at der skete noget."
+  "en": "Nimbuu answers! Your cloud murmurs back in its own voice when you talk to it.",
+  "da": "Nimbuu svarer! Din sky mumler tilbage med sin egen stemme, når du taler til den."
  }
 }
