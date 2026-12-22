@@ -1,0 +1,12 @@
+{
+ "version": "1.4.1",
+ "code": 2012,
+ "abi": "arm64-v8a",
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.4.1.apk",
+ "sha256": "5b044e378fa77b3d6130a8e495b8b82872bf02197bee2d78e8f675ac20048bfc",
+ "size": 20672483,
+ "notes": {
+  "en": "The first update installed by the app itself. Nothing else has changed.",
+  "da": "Den første opdatering, som appen selv installerer. Ellers er intet ændret."
+ }
+}
