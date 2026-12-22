@@ -1,12 +1,12 @@
 {
- "version": "1.6.0",
- "code": 2014,
+ "version": "1.6.1",
+ "code": 2015,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.6.0.apk",
- "sha256": "5b5a26c7910ff7ed6f44b8f9cbf4a78d365046ecd2f1ebcae4a4e1a3db02a04f",
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.6.1.apk",
+ "sha256": "e64664853429af4fc59791935d2d72f9124a257bad2b5847f3ba8939e6924d40",
  "size": 20804103,
  "notes": {
-  "en": "Mix colours: say pink and yellow, red and white stripes, unicorn or volcano, or pick them yourself under Colour mix.",
-  "da": "Bland farver: sig lyserød og gul, røde og hvide striber, enhjørning eller vulkan, eller vælg dem selv under Farvemix."
+  "en": "Talk to Nimbuu now acts on what it hears. Before, some phones heard you but nothing happened.",
+  "da": "Tal til Nimbuu gør nu det, den hører. Før kunne telefonen høre dig, uden at der skete noget."
  }
 }
