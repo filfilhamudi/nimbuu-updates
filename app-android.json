@@ -1,12 +1,12 @@
 {
- "version": "1.7.0",
- "code": 2016,
+ "version": "1.8.0",
+ "code": 2017,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.7.0.apk",
- "sha256": "60e7fcafa21fe0eac91937b96dead3d818e1b2981a8613e744a7c24550bbf0be",
- "size": 20804235,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.8.0.apk",
+ "sha256": "a859db3d87545c0548e62b6c3d22124066bc4b3a47768d9c75f0722a50401e6d",
+ "size": 53954788,
  "notes": {
-  "en": "Nimbuu answers! Your cloud murmurs back in its own voice when you talk to it.",
-  "da": "Nimbuu svarer! Din sky mumler tilbage med sin egen stemme, når du taler til den."
+  "en": "Hands-free: say \"Hello Nimbuu\", wait for its answer, then say what you want. Nimbuu's voice has its own volume in Settings. \"Check for updates\" now updates the lamp right away.",
+  "da": "Håndfri: sig \"Hej Nimbuu\", vent på svaret, og sig så, hvad du vil have. Nimbuus stemme har sin egen lydstyrke i Indstillinger. \"Søg efter opdateringer\" opdaterer nu lampen med det samme."
  }
 }
