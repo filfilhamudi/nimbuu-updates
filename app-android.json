@@ -1,12 +1,12 @@
 {
- "version": "1.4.1",
- "code": 2012,
+ "version": "1.5.0",
+ "code": 2013,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.4.1.apk",
- "sha256": "5b044e378fa77b3d6130a8e495b8b82872bf02197bee2d78e8f675ac20048bfc",
- "size": 20672483,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.5.0.apk",
+ "sha256": "28181b41a1a7afc0c4cb6b912a1f8d5bbcab7382de43d97c4e13654957e6b9e7",
+ "size": 20803959,
  "notes": {
-  "en": "The first update installed by the app itself. Nothing else has changed.",
-  "da": "Den første opdatering, som appen selv installerer. Ellers er intet ændret."
+  "en": "Talk to Nimbuu: tap the microphone and say rainbow, make it rain, louder or good night. Danish and English.",
+  "da": "Tal til Nimbuu: tryk på mikrofonen, og sig regnbue, lad det regne, højere eller godnat. Dansk og engelsk."
  }
 }
