@@ -1,12 +1,12 @@
 {
- "version": "1.8.0",
- "code": 2017,
+ "version": "1.9.0",
+ "code": 2018,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.8.0.apk",
- "sha256": "a859db3d87545c0548e62b6c3d22124066bc4b3a47768d9c75f0722a50401e6d",
- "size": 53954788,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.9.0.apk",
+ "sha256": "b9debf71262aa92c0270ecb720c342c9da206b51d49befe62ac9184b6048ccb6",
+ "size": 53971436,
  "notes": {
-  "en": "Hands-free: say \"Hello Nimbuu\", wait for its answer, then say what you want. Nimbuu's voice has its own volume in Settings. \"Check for updates\" now updates the lamp right away.",
-  "da": "Håndfri: sig \"Hej Nimbuu\", vent på svaret, og sig så, hvad du vil have. Nimbuus stemme har sin egen lydstyrke i Indstillinger. \"Søg efter opdateringer\" opdaterer nu lampen med det samme."
+  "en": "Call Nimbuu and it says hello in its own little voice, with the name you choose in Settings, for example \"Hello, Luna!\".",
+  "da": "Kald på Nimbuu, så siger den hej med sin egen lille stemme og det navn, du vælger i Indstillinger, for eksempel \"Hej, Luna!\"."
  }
 }
