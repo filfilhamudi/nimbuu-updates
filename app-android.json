@@ -1,12 +1,12 @@
 {
- "version": "1.9.1",
- "code": 2019,
+ "version": "1.10.0",
+ "code": 2020,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.9.1.apk",
- "sha256": "6afcb6ac590090f12d0d92aa128b6b3c2578bfe75e23278020abfdd768b92b1a",
- "size": 53971432,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.10.0.apk",
+ "sha256": "89ac96ca3b36de7baa209c6b40e98be5700872a6e9f6763af3037cddac0015f0",
+ "size": 54102972,
  "notes": {
-  "en": "Nimbuu says your name when it starts to listen, and answers every wish in words, for example \"Desert! Gold and orange, Luna!\".",
-  "da": "Nimbuu siger dit navn, når den begynder at lytte, og svarer med ord på alle ønsker, for eksempel \"Ørken! Guld og orange, Luna!\"."
+  "en": "Tap your lamp's Wi-Fi in a list, with full names and 2.4 or 5 GHz. See if the lamp's Wi-Fi is stable. Lamp updates over Bluetooth when there is no Wi-Fi. Nimbuu's spoken words arrive even on a weak connection.",
+  "da": "Vælg lampens Wi-Fi på en liste med hele navne og 2,4 eller 5 GHz. Se om lampens Wi-Fi er stabilt. Opdater lampen over Bluetooth, når der ikke er Wi-Fi. Nimbuus ord når frem, også på en svag forbindelse."
  }
 }
