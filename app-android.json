@@ -1,12 +1,12 @@
 {
- "version": "1.10.0",
- "code": 2020,
+ "version": "1.11.0",
+ "code": 2021,
  "abi": "arm64-v8a",
- "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.10.0.apk",
- "sha256": "89ac96ca3b36de7baa209c6b40e98be5700872a6e9f6763af3037cddac0015f0",
- "size": 54102972,
+ "url": "https://raw.githubusercontent.com/filfilhamudi/nimbuu-updates/main/app/Nimbuu-1.11.0.apk",
+ "sha256": "d3b8d70670ef045f46f61cf898709dfc88ea3e14619ec107f29ace8654f18f7e",
+ "size": 54102968,
  "notes": {
-  "en": "Tap your lamp's Wi-Fi in a list, with full names and 2.4 or 5 GHz. See if the lamp's Wi-Fi is stable. Lamp updates over Bluetooth when there is no Wi-Fi. Nimbuu's spoken words arrive even on a weak connection.",
-  "da": "Vælg lampens Wi-Fi på en liste med hele navne og 2,4 eller 5 GHz. Se om lampens Wi-Fi er stabilt. Opdater lampen over Bluetooth, når der ikke er Wi-Fi. Nimbuus ord når frem, også på en svag forbindelse."
+  "en": "Chat with Nimbuu: it asks how you feel, tells jokes and listens for your answer. Say \"I feel sad\" and it cheers you up. It changes its words and says your name only now and then.",
+  "da": "Snak med Nimbuu: den spørger, hvordan du har det, fortæller jokes og lytter efter dit svar. Sig \"jeg er ked af det\", så trøster den dig. Den varierer sine svar og siger kun dit navn en gang imellem."
  }
 }
